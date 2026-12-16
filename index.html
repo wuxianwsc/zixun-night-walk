@@ -16,13 +16,12 @@ h1{color:var(--gold);margin:0}article button{background:var(--gold);color:var(--
 #audioError,#again{position:absolute;bottom:12%;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--gold);color:var(--ink);height:50px;padding:0 24px;font-size:18px}
 #audioError{bottom:40%}
 #again{bottom:9%;left:auto;right:4%;transform:none;height:40px;font-size:16px;padding:0 14px}
-#watch,#skip{position:absolute;bottom:11%;font-size:17px;padding:0 18px}
+#watch{position:absolute;bottom:11%;font-size:17px;padding:0 18px}
 #watch{left:50%;transform:translateX(-50%);background:var(--gold);color:var(--ink);white-space:nowrap}
-#skip{right:3%;font-size:15px;background:#201138aa;border-width:1px;box-shadow:none;padding:0 10px}
 @container(max-width:600px){
  #music,#pause{min-width:9cqw;height:9cqw;font-size:5cqw;top:2%;padding:0}
  #music{right:13%}
- #watch,#skip,#again,#audioError,article button{font-size:4cqw;height:9cqw;min-width:10cqw;padding:0 2cqw}
+ #watch,#again,#audioError,article button{font-size:4cqw;height:9cqw;min-width:10cqw;padding:0 2cqw}
  article{font-size:3.8cqw;padding:2cqw 4cqw}
  article p{margin:2cqw 0}
 }
@@ -32,11 +31,11 @@ body,button{font-family:Ark,monospace;font-weight:400}
 button{border-radius:6px}
 h1{font-weight:400}
 </style>
-<script type="module" crossorigin src="./assets/index-IH5DCqGM.js"></script>
+<script type="module" crossorigin src="./assets/index-D4qlRi5n.js"></script>
 
 <body class="opening">
 <main>
-<button id="watch">▶ 播放序章</button><button id="skip">跳过</button>
+<button id="watch">▶ 播放序章</button>
 <canvas></canvas><button id="pause" aria-label="暂停">Ⅱ</button>
 <button id="music" aria-label="关闭声音">♫</button>
 <button id="audioError" hidden>音乐加载失败，点击重试</button><button id="again" hidden>再跳一次</button>
