@@ -8,7 +8,7 @@ node --test world.test.js
 npm run build
 ```
 
-本地开发使用 `npm run dev`，也可在 OhMyGame 中打开本项目。发布时只使用 `dist/` 构建产物。公开站点与本私有源码仓库独立维护。
+本地开发使用 `npm run dev`，也可在 OhMyGame 中打开本项目。源码位于 `source` 分支根目录，`main` 分支仅用于发布 GitHub Pages 游戏。
 
 - [游戏入口](main.js) 与 [节奏判定](world.js)
 - [周年时间线](milestones.js) 与 [设计文档](canvas/documents/d0217d32-9546-48bf-bea8-eddf60ba5c02.md)
