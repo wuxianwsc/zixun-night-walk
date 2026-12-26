@@ -1,0 +1,11 @@
+/node_modules/
+/dist/
+/.ohmygame/jobs/
+/.ohmygame/media/imported/Agent playtest *.mp4
+/*.mp4
+.DS_Store
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc

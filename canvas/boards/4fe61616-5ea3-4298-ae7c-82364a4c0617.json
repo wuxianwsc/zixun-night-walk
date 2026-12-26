@@ -1,0 +1,393 @@
+{
+  "version": 2,
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "nodes": [
+    {
+      "id": "document-0c577176",
+      "type": "document",
+      "position": {
+        "x": 96,
+        "y": 96
+      },
+      "data": {
+        "documentId": "d0217d32-9546-48bf-bea8-eddf60ba5c02"
+      },
+      "title": "紫讯存档 · 2026"
+    },
+    {
+      "id": "poster",
+      "type": "asset",
+      "position": {
+        "x": 660,
+        "y": 100
+      },
+      "data": {
+        "assetId": "0971e5d4-74d4-4e90-a58f-45b0571258b4",
+        "mediaType": "image"
+      },
+      "title": "紫讯海报"
+    },
+    {
+      "id": "0c0ea769-1dc7-45c0-8323-358434f10687",
+      "type": "image",
+      "position": {
+        "x": 1216,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Wide 16:9 pixel art gameplay background only. Blue azure sky with beautiful sweeping salmon pink sunlit cumulus clouds at edges, sparse sparkling stars, open blue center, distant lavender modern city skyline in lower third with distinctly varied towers and windows, and lush layered rolling mint teal tree canopy along bottom 13%. Atmospheric pastel colors, crisp limited palette chunky pixels. NO ground, characters, items, logo, words or UI.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "poster"
+          }
+        ],
+        "assetId": "69876865-15bd-4914-bcef-a86400e12577"
+      },
+      "title": "云城"
+    },
+    {
+      "id": "ae83a828-6ee7-4ce2-9749-17609ecc08c3",
+      "type": "image",
+      "position": {
+        "x": 1776,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Game sprite atlas landscape 4 columns x 3 rows regular equal grid. pure chroma GREEN #00ff00 background, no shadows or labels or lines. Each sprite isolated centered fully padded. Row one four poses same cute purple bird yellow crest red cape white belly as poster facing RIGHT empty hands: standing, running legs spread, running passing legs, jumping wings raised. Row two single gold coin, pink pixel heart, turquoise floppy disk, purple gold treasure chest. Row three angry red round spiky bug with feet, yellow star, small wooden right arrow sign, clump of white daisies and leaves. Bold dark plum outlines, chunky retro pixel art.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "poster"
+          }
+        ],
+        "assetId": "f6b88901-160d-4e58-a714-714743266b2f"
+      },
+      "title": "紫鸟动作及道具"
+    },
+    {
+      "id": "e1839f74-aaf4-4ff7-924a-43a2dca2836c",
+      "type": "image",
+      "position": {
+        "x": 2336,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Wide 16:9 gameplay mockup pixel art side scrolling platformer, tiny poster bird running right on lime grass purple earth, coins leading up to floating platforms, blue sky pink clouds lavender skyline, three hearts top left, tiny pause top right. No title or poster text.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "poster"
+          }
+        ],
+        "assetId": "e7530671-1970-42e4-b9b7-9c4afd99f557"
+      },
+      "title": "关卡构图"
+    },
+    {
+      "id": "131b3b2b-475a-4add-a491-e0fd38b7a5d4",
+      "type": "image",
+      "position": {
+        "x": 2896,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Widescreen 16:9 full bleed masterpiece cinematic detailed pixel art video game side-scroller parallax sky background only. Keep city skyline confined to bottom quarter, sky fills upper 75%. No ground, platforms, characters, items, text, logo, UI. Epic climactic scene: a vast radiant white golden rising sun bursting through a canyon of luminous rose and violet clouds, long shafts of warm light and hundreds of threads of golden starlight converging towards distant futuristic city. Same polished pixel art as reference, jewel tones, dramatic light, distinct pixels.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "0c0ea769-1dc7-45c0-8323-358434f10687"
+          }
+        ],
+        "assetId": "410b3469-14cb-4278-88c0-c122ae2c6033"
+      },
+      "title": "破晓 · 最后一跃"
+    },
+    {
+      "id": "50a7a7e4-fc33-4fdb-ae49-5b420995206a",
+      "type": "image",
+      "position": {
+        "x": 3456,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Widescreen 16:9 full bleed masterpiece cinematic detailed pixel art video game side-scroller parallax sky background only. Keep city skyline confined to bottom quarter, sky fills upper 75%. No ground, platforms, characters, items, text, logo, UI. At midnight brilliant turquoise luminous aurora and meteor trails through indigo star field and vivid purple clouds above electric neon windows. Same polished pixel art as reference, jewel tones, dramatic light, distinct pixels.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "0c0ea769-1dc7-45c0-8323-358434f10687"
+          }
+        ],
+        "assetId": "45484116-3261-4ea2-9871-81c32e00e1f3"
+      },
+      "title": "深夜 · 星河"
+    },
+    {
+      "id": "8c35f343-1c75-4ef7-89ed-34f9feb8081d",
+      "type": "image",
+      "position": {
+        "x": 4016,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Widescreen 16:9 full bleed masterpiece cinematic detailed pixel art video game ending illustration Cinematic final keyframe. From behind, small iconic purple bird hero with yellow crest and billowing long red cape on a grassy cliff with a single tiny glowing teal four point star floating close beside it. Pair centered lower third, looking out at countless golden star trails lighting up windows of an immense beautiful city far below at sunrise. Huge breathtaking scale. Upper half deep indigo open sky with a few stars fading into warm golden pink horizon. No text.. Same polished pixel art as reference, jewel tones, dramatic light, distinct pixels.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "poster"
+          }
+        ],
+        "assetId": "f4004370-51df-48d9-af51-7fabd3e7ea72"
+      },
+      "title": "尾声 · 万家灯火"
+    },
+    {
+      "id": "ae45db61-a502-476a-9927-affda4e6fc35",
+      "type": "image",
+      "position": {
+        "x": 4576,
+        "y": 96
+      },
+      "data": {
+        "prompt": "Widescreen 16:9 full bleed masterpiece cinematic detailed pixel art video game side-scroller parallax sky background only. Keep city skyline confined to bottom quarter, sky fills upper 75%. No ground, platforms, characters, items, text, logo, UI. At golden sunset, towering fiery peach and coral cumulus clouds backlit by sun, gleaming lavender towers and reflections. Same polished pixel art as reference, jewel tones, dramatic light, distinct pixels.",
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "0c0ea769-1dc7-45c0-8323-358434f10687"
+          }
+        ],
+        "assetId": "b3b56f77-93e1-4520-a199-d046c3deb724"
+      },
+      "title": "黄昏 · 并肩"
+    },
+    {
+      "id": "192a4941-83cf-4d16-9c93-6a632fc4751b",
+      "type": "image",
+      "position": {
+        "x": 5136,
+        "y": 96
+      },
+      "title": "星轨 · 回望地球",
+      "data": {
+        "prompt": "16:9 widescreen full bleed pixel art game environment. stunning view from orbit, sweeping CURVED edge of planet Earth along BOTTOM 30%, countless warm golden city lights tracing continents at night, bright cyan atmospheric rim and a little gold sunrise flare, upper 70% deep midnight star field with a luminous pink violet milky way nebula and sparkling stars. No buildings or skyline. Use only style from reference, entirely new composition. Highly polished, atmospheric cinematic pixel art, bold pixels, vibrant colors, no characters text platforms or HUD.",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "50a7a7e4-fc33-4fdb-ae49-5b420995206a"
+          }
+        ],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "assetId": "f28cebba-2f05-4c89-8dd3-40ba1dab659d"
+      }
+    },
+    {
+      "id": "8ece7337-2337-468b-951a-f3dba107b707",
+      "type": "image",
+      "position": {
+        "x": 5696,
+        "y": 96
+      },
+      "title": "云端 · 月升",
+      "data": {
+        "prompt": "16:9 widescreen full bleed pixel art game environment. high above city, flying through clouds. Endless sea of fluffy lavender sunset clouds covering lower quarter, wisps of peach pink clouds at edges, gorgeous luminous huge crescent moon on upper right and shooting stars, deep cobalt indigo starry twilight sky above. No land or buildings. Use only style from reference, entirely new composition. Highly polished, atmospheric cinematic pixel art, bold pixels, vibrant colors, no characters text platforms or HUD.",
+        "images": [
+          {
+            "type": "node",
+            "nodeId": "50a7a7e4-fc33-4fdb-ae49-5b420995206a"
+          }
+        ],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "assetId": "f4d82df7-937f-4901-8ac2-0c2d34aae01a"
+      }
+    },
+    {
+      "id": "9a175029-a250-43b9-b9e8-37b46a672752",
+      "type": "image",
+      "position": {
+        "x": 6256,
+        "y": 96
+      },
+      "title": "云端 · 清月",
+      "data": {
+        "prompt": "16:9 landscape full-bleed high-quality finely detailed pixel art side scrolling game background plate, clean stepped pixel edges. Above clouds. Soft blue-gray sea of moonlit clouds only at bottom 25%. Small elegant ivory crescent moon at x=69% y=28%, diameter 8% of frame height. Soft halo. No city. Calm natural normal clear night sky mostly empty negative space in the center, a restrained deep navy #051426 to muted steel blue #285071 gradient with very sparse tiny white pinprick stars. Believable colors, peaceful and cozy. NO PURPLE, no violet, no magenta, no pink, no nebula or milky way, no aurora, no meteor streaks, no fantasy effects or neon, no oversized stars, no characters, no letters, no text, no icons, no frame, no platforms.",
+        "images": [],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "assetId": "b0f89f36-523e-4751-864e-6a10e74fc5c3"
+      }
+    },
+    {
+      "id": "35cd10f2-5eab-4d61-b775-88e66360c7a4",
+      "type": "image",
+      "position": {
+        "x": 6816,
+        "y": 96
+      },
+      "title": "地球 · 静夜",
+      "data": {
+        "prompt": "16:9 landscape full-bleed high-quality finely detailed pixel art side scrolling game background plate, clean stepped pixel edges. Low orbit. Curved earth at night fills bottom 30%, natural thin blue atmospheric rim, dark oceans and subtle clusters of amber lights showing coastlines. Above is near-black quiet empty space, few tiny stars. No sun or moon. Calm natural normal clear night sky mostly empty negative space in the center, a restrained deep navy #051426 to muted steel blue #285071 gradient with very sparse tiny white pinprick stars. Believable colors, peaceful and cozy. NO PURPLE, no violet, no magenta, no pink, no nebula or milky way, no aurora, no meteor streaks, no fantasy effects or neon, no oversized stars, no characters, no letters, no text, no icons, no frame, no platforms.",
+        "images": [],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "assetId": "1e47eff9-2cd0-44c9-8b8f-30eb3a15711b"
+      }
+    },
+    {
+      "id": "d121159c-197a-4a3d-a1aa-49aa81da57e0",
+      "type": "image",
+      "position": {
+        "x": 7376,
+        "y": 96
+      },
+      "title": "城市 · 蓝夜",
+      "data": {
+        "prompt": "16:9 landscape full-bleed high-quality finely detailed pixel art side scrolling game background plate, clean stepped pixel edges. Quiet ordinary nighttime city skyline with small amber lit windows and dark tree silhouettes only in bottom 16%. Wisps of slate blue clouds near edges and low horizon, a few tiny lights. No moon. Calm natural normal clear night sky mostly empty negative space in the center, a restrained deep navy #051426 to muted steel blue #285071 gradient with very sparse tiny white pinprick stars. Believable colors, peaceful and cozy. NO PURPLE, no violet, no magenta, no pink, no nebula or milky way, no aurora, no meteor streaks, no fantasy effects or neon, no oversized stars, no characters, no letters, no text, no icons, no frame, no platforms.",
+        "images": [],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "assetId": "4ac03d11-7fb2-4125-864a-f6ea54130565"
+      }
+    },
+    {
+      "id": "asset-5d3bc9f1",
+      "type": "asset",
+      "position": {
+        "x": 7936,
+        "y": 96
+      },
+      "title": "向着星空 · 正曲 126 BPM",
+      "data": {
+        "assetId": "7fb315df-73af-4079-80cd-2e9f3c352722",
+        "mediaType": "audio"
+      }
+    },
+    {
+      "id": "asset-aa42f600",
+      "type": "asset",
+      "position": {
+        "x": 8496,
+        "y": 96
+      },
+      "title": "与星同行 · 音乐盒序章",
+      "data": {
+        "assetId": "d34de764-ce9e-40f1-95c8-be0be9f13d19",
+        "mediaType": "audio"
+      }
+    },
+    {
+      "id": "35d7810b-2212-4d19-82d3-5f94a89ad6bc",
+      "type": "image",
+      "position": {
+        "x": 9056,
+        "y": 96
+      },
+      "title": "登月 · 珍珠白满月",
+      "data": {
+        "prompt": "Square 1:1 sprite asset for a beautiful hand-pixeled cinematic indie night-sky game. Exactly one perfectly circular full moon centered, its diameter 90% of the square canvas, thin even margin on all four sides, pure flat black background. A breathtaking luminous pearl ivory full moon, entire face illuminated with gorgeous finely detailed recognizable lunar maria patterns of soft desaturated moonstone blue and pale champagne and very delicate lilac-gray, tiny delicate raised impact crater rims and sparse tiny subtle starburst ray ejecta, softly shaded spherical edges, crisp bright warm ivory rim at the top. Elegant precise high resolution pixel art, art-directed color clusters, clean silhouette, enchanting moonlight. No halo outside the sphere, no stars, no shadow over moon face, no text, no face, no character, no ornaments, no clouds. Moon must be full round, not cropped.",
+        "images": [],
+        "model": {
+          "provider": "codex-cli",
+          "id": "codex-image"
+        },
+        "params": {
+          "resolution": "1K",
+          "aspectRatio": "1:1"
+        },
+        "assetId": "9ec3959b-617f-405c-9fac-fd546255779e"
+      }
+    }
+  ],
+  "edges": [],
+  "id": "4fe61616-5ea3-4298-ae7c-82364a4c0617"
+}

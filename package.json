@@ -1,0 +1,1 @@
+{"name":"zixun-save","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build --base=./"},"devDependencies":{"vite":"^6.4.0"},"dependencies":{"@cocos/dragonbones-js":"1.0.2"}}
